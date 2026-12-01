@@ -10,8 +10,9 @@ int main(){
         }
         else {
             r = mid; 
-            
+
         }
+        cout << arr[l] << nl ; 
 
 
     }
