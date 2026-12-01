@@ -32,6 +32,8 @@ int main(){
             flag = 1; 
             break; 
         } 
+        cout <<flag << endl; 
         
+
    }
 } 
