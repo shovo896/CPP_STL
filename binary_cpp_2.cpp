@@ -15,5 +15,10 @@ int main(){
         cout << arr[l] << nl ; 
 
 
+        if (arr[l] == x) cout  << arr[l] << endl; 
+        else cout << -1 << endl;
+        
+
+
     }
 }
