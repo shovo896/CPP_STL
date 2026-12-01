@@ -24,5 +24,9 @@ int main(){
             flag = 1;
             break ; 
         }
+        if (arr[l]==x){
+            flag = 1; 
+            break; 
+        }
    }
 } 
