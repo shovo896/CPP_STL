@@ -7,4 +7,14 @@ int main(){
         cin >> arr[i];
     }
     int x ; cin >> x;
+    int l = 0 , r = n-1;
+   while (r-l > 1){
+        int mid = (l+r)/2;
+        if (arr[mid] <= x){
+            l = mid;
+        }
+        else{
+            r = mid;
+        }
+   }
 } 
