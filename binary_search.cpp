@@ -28,5 +28,10 @@ int main(){
             flag = 1; 
             break; 
         }
+        if (arr[r]==x){
+            flag = 1; 
+            break; 
+        } 
+        
    }
 } 
