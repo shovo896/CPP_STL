@@ -8,6 +8,11 @@ int main(){
          if (arr[mid] < x){ 
             l = mid+1;
         }
-        
+        else {
+            r = mid; 
+            
+        }
+
+
     }
 }
