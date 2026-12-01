@@ -10,8 +10,11 @@ int main(){
     int l = 0 , r = n-1;
    while (r-l > 1){
         int mid = (l+r)/2;
-        if (arr[mid] <= x){
-            l = mid;
+        if (arr[mid] < x){
+            l = mid+1;
+        }
+        if (arr[mid] > x){
+            r = mid-1;
         }
         else{
             r = mid;
