@@ -26,4 +26,27 @@ int main() {
     }
 
     return 0;
+    // int idx = lower_bound(st.begin(), st.end(), x) - st.begin();
+
+
+   // the solution with array 
+
+   int arr[n]; 
+   for(int i = 0; i < n; i++){
+        cin >> arr[i];
+   }
+   int x ; cin >> x; 
+   cout  << *lower_bound(arr, arr+n, x) << endl; 
+   int idx = lower_bound(arr, arr+n, x) - arr; 
+
+   if (upper_bound(arr, arr+n, x) == arr+n){
+        cout << "No element greater than " << x << " found." << endl;
+   }
+   else{
+        cout << *upper_bound(arr, arr+n, x) << endl; 
+   }
+   cout << "The index of the first element greater than or equal to " << x << " is: " << idx << endl; 
+   cout << idx << endl;
+   
+
 }
