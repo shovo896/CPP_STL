@@ -20,14 +20,13 @@ int main() {
     while (l <= r) {
         int mid = l + (r + l) / 2;
 
-        if (arr[mid] == x) {
-            cout << arr[mid] << '\n';
-            return 0;
+        if (arr[mid] > x ) { 
+            l = mid ; 
+
         }
-        if (arr[mid] < x) {
-            l = mid + 1;
-        } else {
-            r = mid - 1;
+        else { 
+            r = mid - 1; 
+            
         }
     }
 
