@@ -7,8 +7,8 @@ int main(){
         cin >> arr[i];
     } 
     int x ; cin >> x; 
-    cout << lower_bound(arr,arr+n,x) << endl; 
-    
+    cout << *lower_bound(arr,arr+n,x) << endl; 
+
 
 
 
