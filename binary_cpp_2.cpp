@@ -31,5 +31,7 @@ int main() {
     }
 
     cout << "The largest index of " << x << " is: " << r << endl;
+    if (arr[l] > x) cout << arr[l] << endl; 
+    else cout << "No element greater than " << x << " found." << endl;
     return 0;
 }
