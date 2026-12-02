@@ -25,7 +25,7 @@ int main() {
 
         }
         else { 
-            r = mid+ 1; 
+            l = mid+ 1; 
 
         }
     }
