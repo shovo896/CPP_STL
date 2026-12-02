@@ -2,12 +2,13 @@
 using namespace std; 
 int main(){ 
     int n ; cin >> n;
-    vector<int> arr(n); 
+    set<int> st; 
     for(int i = 0; i < n; i++){
-        cin >> vec[i];
+        int temp; cin >> temp;
+        st.insert(temp);
     } 
     int x ; cin >> x; 
-    cout << *lower_bound(vec.begin(),vec.end(),x) <<endl; 
+    cout << *lower_bound(st.begin(),st.end(),x) <<endl; 
 
 
 
