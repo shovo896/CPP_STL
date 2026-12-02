@@ -26,10 +26,10 @@ int main() {
         }
         else { 
             r = mid - 1; 
-            
+
         }
     }
 
-    cout << -1 << '\n';
+    cout << "The largest index of " << x << " is: " << r << endl;
     return 0;
 }
