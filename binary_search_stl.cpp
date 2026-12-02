@@ -7,7 +7,7 @@ int main(){
         cin >> vec[i];
     } 
     int x ; cin >> x; 
-    cout << *lower_bound(arr,arr+n,x) << endl; 
+    cout << *lower_bound(vec.begin(),vec.end(),x) <<endl; 
 
 
 
