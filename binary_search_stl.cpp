@@ -47,7 +47,7 @@ int main() {
    }
    cout << "The index of the first element greater than or equal to " << x << " is: " << idx << endl; 
    cout << idx << endl;
-   while (*it < x )++it ; 
+   while (it != st.end() && *it < x )++it ; 
    cout << *it << endl;
 
 }
