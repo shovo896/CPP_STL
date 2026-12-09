@@ -22,8 +22,19 @@ class Solution {
             else if (segment == 2 and  nums[mid] >= nums[0]){
                 l = mid + 1 ; 
             }
-            else if (nums[mid] < target) l = mid + 1 ; 
-            else r = mid ;
+           else {
+            if(nums[mid]> target){
+                r = mid -1 ; 
+            }
+            else if (nums[mid] < target){
+                l = mid + 1 ; 
+            }
+            else {
+                return mid ; 
+
+                break ; 
+            }
+           }
         }
         return -1 ;
     }
