@@ -1,44 +1,32 @@
-#include<iostream> 
-#include<algorithm> 
-#include<vector> 
+#include <vector>
 
 class Solution {
-    public : 
-    int search(vector<int> &nums ,int target){
+public:
+    int search(std::vector<int>& nums, int target) {
+        int left = 0;
+        int right = static_cast<int>(nums.size()) - 1;
 
-        int n = nums.size();
-        int segment ; 
-        if(nums[0] <= target) segment = 1 ; 
-        else segment = 0 ; 
-        int l = 0 , r = n-1 ; 
-        while (l< r){
-            int mid = (l+r)/2 ;
-            if (segment == 1 and nums[mid] < nums[0]){
-                r = mid -1 ;
+        while (left <= right) {
+            int mid = left + (right - left) / 2;
+            if (nums[mid] == target) {
+                return mid;
+            }
 
-
-
+            if (nums[left] <= nums[mid]) {
+                if (nums[left] <= target && target < nums[mid]) {
+                    right = mid - 1;
+                } else {
+                    left = mid + 1;
+                }
+            } else {
+                if (nums[mid] < target && target <= nums[right]) {
+                    left = mid + 1;
+                } else {
+                    right = mid - 1;
+                }
             }
-            else if (segment == 2 and  nums[mid] >= nums[0]){
-                l = mid + 1 ; 
-            }
-           else {
-            if(nums[mid]> target){
-                r = mid -1 ; 
-            }
-            else if (nums[mid] < target){
-                l = mid + 1 ; 
-            }
-            else {
-                return mid ; 
-
-                break ; 
-            }
-           }
         }
-        return -1 ;
+
+        return -1;
     }
-    if (nums[l] == target) return l ; 
-    else return -1 ;
-    
 };
