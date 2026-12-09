@@ -19,6 +19,16 @@ int main() {
         while (l <r ){ 
             long long mid = (l+r)/2 ; 
         }
+        if (f(mid)> Y) {
+
+            r = mid - 1 ; 
+        else if (f(mid) < Y) {
+            l = mid + 1 ; 
+        }
+        else {
+            cout << mid << endl ; 
+            break ; 
+        }
 
     }
 }
