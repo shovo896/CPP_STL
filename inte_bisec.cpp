@@ -2,6 +2,7 @@ class Solution {
     public : 
     int  searchInsert(vector<int>&nums , int target){ 
         int n = nums.size() ; 
+        if (nums[n-1] < target ) return n ;
         int l = 0 ; r = n-1 ; 
         while (l < r ){ 
             int mid = (l+r)/2 ; 
@@ -9,6 +10,6 @@ class Solution {
             else r = mid ;
         }
         return l ;
-        
+
     }
 }
