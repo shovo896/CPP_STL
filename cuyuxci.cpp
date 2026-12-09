@@ -38,4 +38,7 @@ class Solution {
         }
         return -1 ;
     }
-}
+    if (nums[l] == target) return l ; 
+    else return -1 ;
+    
+};
