@@ -29,6 +29,7 @@ int main() {
             cout << mid << endl ; 
             break ; 
         }
+    }
 
     }
 }
