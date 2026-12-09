@@ -9,8 +9,12 @@ class Solution {
         if (flow== fhigh) return {-1,-1};
         else {
             int frst = itlow - arr.begin(); 
-            int lst = itup - arr.begin() - 1; 
+            int lst = itup - arr.begin() - 1;
             
+            return {frst,lst}; 
+
+            
+
         }
     }
 }; 
