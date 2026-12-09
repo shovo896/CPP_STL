@@ -1,7 +1,22 @@
 #include <iostream>
 using namespace std;
-long long f(long long n) {
-    return (n * (n + 1)) / 2;
+int compareTriangular(long long n, long long target) {
+    long long a = n, b = n + 1;
+    if (a % 2 == 0) {
+        a /= 2;
+    } else {
+        b /= 2;
+    }
+
+    if (a > target / b) {
+        return 1;
+    }
+
+    long long value = a * b;
+    if (value < target) {
+        return -1;
+    }
+    return 0;
 }
 
 
@@ -23,11 +38,11 @@ int main() {
 
         while (l <= r) {
             long long mid = l + (r - l) / 2;
-            long long value = f(mid);
+            int comparison = compareTriangular(mid, Y);
 
-            if (value > Y) {
+            if (comparison > 0) {
                 r = mid - 1;
-            } else if (value < Y) {
+            } else if (comparison < 0) {
                 l = mid + 1;
             } else {
                 answer = mid;
