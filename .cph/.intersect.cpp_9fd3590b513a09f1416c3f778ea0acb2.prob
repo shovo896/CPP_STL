@@ -1,0 +1,1 @@
+{"name":"Local: intersect","url":"/Users/Shared/CPP_STL/intersect.cpp","tests":[{"id":1796826927531,"input":"1 2 4 5 ","output":""},{"id":1796826949151,"input":"","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/Users/Shared/CPP_STL/intersect.cpp","group":"local","local":true}
