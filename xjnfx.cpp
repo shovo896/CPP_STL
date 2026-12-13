@@ -18,6 +18,7 @@ int  main(){
                      else {
                             r = mid; 
                      }
+                     cout << l << endl; 
               }
        }
 }
