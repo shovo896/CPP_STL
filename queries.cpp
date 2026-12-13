@@ -10,4 +10,6 @@ int main(){
        for(auto &i : b){
               cout << upper_bound(a.begin(), a.end(), i) - a.begin() << endl;
        }
+       cout << '\n'
+            << endl; 
 }
