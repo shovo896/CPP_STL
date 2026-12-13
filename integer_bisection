@@ -10,6 +10,6 @@ int main(){
        while(q--){
               int n; 
               cin >> n; 
-              
+              cout  << upper_bound((a,a+n,n) - a) << endl;
        }
 }
