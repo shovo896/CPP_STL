@@ -1,0 +1,29 @@
+# Compiled binaries
+*.exe
+*.o
+*.obj
+*.bin
+
+# Extensionless compiled outputs
+binary_cpp_2
+d_custom_array
+dguvhj
+djsn
+first
+follw
+hbnc
+hjghx
+ibntegh
+jcvnbk
+power
+power_extenc
+
+# Competitive Programming Helper cache
+.cph/
+
+# LaTeX build artifacts (keep PDFs)
+out/*
+!out/*.pdf
+
+# Code Runner temp files
+tempCodeRunnerFile.cpp
