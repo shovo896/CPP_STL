@@ -5,7 +5,7 @@ int main(){
        for (int i = 1; i <= 10000;i++){ 
               vct[i-1]= 1LL * i * i * i; 
        }
-       int t;
+       long long  t;
        cin >> t; 
        while(t--){
               int x;
