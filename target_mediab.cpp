@@ -24,9 +24,9 @@ int main(){
        for(auto &i:a)
               cin >> i;
        sort(a.begin(),a.end());
-       int l = 1, r = 2e-9;
+       int l = 1, r = 2e9;
        while (l<r){ 
-              int mid = (l + (r-l)) / 2;
+              int mid = (l + (r-l+1)) / 2;
 
               if(fun(a,mid)<=k){
                      l = mid;
