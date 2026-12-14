@@ -3,6 +3,12 @@
 using namespace std;
 long long fun (string t, string p){
        int idx = 0;
+       for (auto c:t){
+              idx++; 
+              if (idx ==[int]p.size()) {
+                     return true;
+              }
+       }
 }
 int main(){
        int n, k;
