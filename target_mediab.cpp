@@ -18,13 +18,18 @@ int fun(vector<int> &a,int tar){   // median = tar korte minimum korte hbe
        return res;
 } 
 int main(){
-       int n;
-       cin >> n; 
+       int n, k;
+       cin >> n>>k; 
        vector<int> a(n);
        for(auto &i:a)
               cin >> i;
+       sort(a.begin(),a.end());
        int l = 1, r = 2e-9;
        while (l<r){ 
               int mid = (l + (r-l)) / 2;
+
+              if(fun(a,mid)<=k){
+                     l = mid;
+              }
        }
 }
