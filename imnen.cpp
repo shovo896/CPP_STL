@@ -12,8 +12,11 @@ int main(){
               int t;
        cin >> t;
        int x;
-       while(t--){ 
-              
+       while(t--){
+              int x;
+              for (int i = 0; i <= 10000;++i){ 
+                     int target = x - arr[i];
+              }
        }
 
 }
