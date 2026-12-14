@@ -1,7 +1,7 @@
 #include <bits/stdc++.h>
 #include <vector>
 using namespace std;
-long long fun(string t )
+long long fun(string t , vector<int> &a, int tar)
 { // median = tar korte minimum korte hbe
        int n = a.size();
        int res = 0;
