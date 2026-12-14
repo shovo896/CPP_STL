@@ -17,6 +17,16 @@ int main(){
               for (int i = 0; i <= 10000;++i){ 
                      int target = x - arr[i];
               }
+              if(binary_search(vct.begin(),vct.end(),target)!=vct.end()){
+                     {
+                            found = 1;
+                            break; 
+                     }
+                     cout << "YES" << endl;
+              }
+              else{
+                     cout << "NO" << endl;
+              }
        }
 
 }
