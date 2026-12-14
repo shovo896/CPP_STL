@@ -31,5 +31,10 @@ int main(){
               if(fun(a,mid)<=k){
                      l = mid;
               }
+              else{
+                     r = mid - 1; 
+              }
        }
+
+       cout << l  << '\n';
 }
