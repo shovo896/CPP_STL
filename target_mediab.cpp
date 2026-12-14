@@ -9,25 +9,29 @@ long long fun (string t, string p){
                      return true;
               }
        }
+
+       return false; 
+
 }
 int main(){
-       int n, k;
-       cin >> n>>k; 
-       vector<int> a(n);
-       for(auto &i:a)
-              cin >> i;
-       sort(a.begin(),a.end());
-       int l = 1, r = 2e9;
-       while (l<r){ 
-              int mid = (l + (r-l+1)) / 2;
+       string s, t; 
+       cin >> s >> t; 
+       vector<int> vct(s.size());
+       for(auto &i:vct) cin >> i;
+       int l = 0 ,r = vct.size()-1 ;
+       while(l<r){ 
+              int mid= (l+r)/2;
 
-              if(fun(a,mid)<=k){
-                     l = mid;
+              // 0 ... mid porjonto shob s[i] gulo new da bana
+              bool cross[n];
+              for (int i = 0; i < n;++i){ 
+                     cross[i] = false;
               }
-              else{
-                     r = mid - 1; 
+              for (int i = 0; i <= mid; ++i)
+                     cross[i] = true; 
+              string newt= "";
+              for (int i = 0; i < n; i++){ 
+                     if(cross[i] == false) newt += s[i];
               }
        }
-
-       cout << l  << '\n';
 }
