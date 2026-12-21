@@ -6,13 +6,19 @@ double f(double x){
 int main(){
        double c; cin >> c ;
        double l = 0, r = c;
-       while(l<r){ 
+       for(int i=0 ; i < 50 ;i++){ { 
+              double mid =(l+r)/2; 
               if(f(mid)<c){
                      r = mid; 
 
               }
               else {
                      l = mid; 
-              } 
+              }
+              
+              
+
+              
        }
 }
+} 
