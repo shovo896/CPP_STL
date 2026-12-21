@@ -1,7 +1,7 @@
 #include<bits/stdc++.h>
 using namespace std; 
 double f(double x){
-       return x * x; 
+       return x * x* x; 
 }
 int main(){
        double c; cin >> c ;
