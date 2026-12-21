@@ -5,7 +5,7 @@ double f(double x){
 }
 int main(){
        double c; cin >> c ;
-       double l = 0, r = c;
+       double l = 0, r = max(1.0,c);
        for(int i=0 ; i < 50 ;i++){ { 
               double mid =(l+r)/2; 
               if(f(mid)<c){
