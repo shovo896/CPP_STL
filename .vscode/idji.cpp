@@ -21,5 +21,5 @@ int main(){
               
        }
 }
-cout<< l << '\n';
+cout<< fixed << setprecision(10) << l << '\n';
 } 
