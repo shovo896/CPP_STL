@@ -1,8 +1,9 @@
 #include <bits/stdc++.h>
 using namespace std;
-double f(double x)
+double f(double x)// polynomial solving 
 {
-       return x * x * x;
+       return 3 * x * x + 2.0 * x + 5.0;
+       
 }
 int main()
 {
