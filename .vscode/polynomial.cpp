@@ -11,6 +11,7 @@ int main()
        cin >> c;
        double l = 0, r = max(1.0, c); // important to set r as max(1.0,c) because if c < 1, then the square root will be greater than c
        for (int i = 0; i < 50; i++)
+       while(r-l  > 0.00000001)
        {
               {
                      double mid = (l + r) / 2;
