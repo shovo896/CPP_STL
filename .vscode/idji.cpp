@@ -7,12 +7,12 @@ int main(){
        double c; cin >> c ;
        double l = 0, r = c;
        while(l<r){ 
-              double mid =(l+r)/2; 
-              if(f(mid) < c){
-                     l = mid;
-              } else {
-                     r = mid;
+              if(f(mid)<c){
+                     r = mid; 
+
               }
+              else {
+                     l = mid; 
+              } 
        }
-       cout << l << endl;
 }
