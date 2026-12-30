@@ -16,9 +16,14 @@ int main() {
         long double L, n, c;
         cin >> L >> n >> c;
 
-        // The expanded cable length is greater than the straight span.
+        // The expanded cable length is greater than the straight span length 
         const long double cableLength = L * (1.0L + n * c);
         const long double halfSpan = L / 2.0L;
+
+        if (cableLength <= L) {
+            cout << 0.0L << '\n';
+            continue;
+        }
 
         // For a circular arc, radius = L/2 gives the longest possible arc
         // for a fixed chord. Increasing the radius makes the arc shorter.
