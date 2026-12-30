@@ -21,7 +21,7 @@ int main(){
         }
         double h = Lo -sqrt(Lo*Lo - (L/2)*(L/2)) ; 
         cout << fixed << setprecision(10) << h << endl;
-        cout << fixed << setprecision(10) << Lo << endl;
+        cout << fixed << setprecision(6) << Lo << endl;
     
     
     
