@@ -33,7 +33,8 @@ int main() {
         for (int i = 0; i < 120; ++i) {
             const long double radius = (low + high) / 2.0L;
             const long double arcLength =
-                2.0L * radius * asin(halfSpan / radius);
+                2.0L * radius * asin(halfSpan / radius);// precision issue with asin 
+            
 
             if (arcLength > cableLength) {
                 low = radius;
