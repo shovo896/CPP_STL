@@ -19,6 +19,8 @@ int main(){
             if(SS >= c) Lo = mid ; 
             else Hi = mid ; 
         }
+        double h = Lo -sqrt(Lo*Lo - (L/2)*(L/2)) ; 
+        cout << fixed << setprecision(10) << h << endl;
         cout << fixed << setprecision(10) << Lo << endl;
     
     
