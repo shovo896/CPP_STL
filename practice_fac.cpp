@@ -1,3 +1,5 @@
+#iclude <bits/stdc++.h> 
+using namespace std ; 
 
 
 
@@ -18,7 +20,7 @@ int main(){
         }
         cout << "Case #" << tc << ": " << L << endl; 
         cout << fixed << setprecision(10) << L << endl; 
-        
+
 
     }
 }
