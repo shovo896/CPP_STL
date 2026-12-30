@@ -1,34 +1,47 @@
-#iclude <bits/stdc++.h> 
-using namespace std ; 
+#include <cmath>
+#include <iomanip>
+#include <iostream>
+#include <algorithm>
+using namespace std;
 
+int main() {
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
 
+    int t;
+    cin >> t;
 
-int main(){ 
-    int t; cin >> t; 
-    for (int tc = 1 ; tc <= t ; t++){ 
+    cout << fixed << setprecision(10);
+    while (t--) {
+        long double L, n, c;
+        cin >> L >> n >> c;
 
-        double L,n,c ; 
-        cin >> L >> n >> c ; 
+        // The expanded cable length is greater than the straight span.
+        const long double cableLength = L * (1.0L + n * c);
+        const long double halfSpan = L / 2.0L;
 
-        double Lo=0,Hi= 1e-9 ; 
-        for(int i=0 ; i <= 100 ;i++){ 
-            double mid = (Lo+Hi)/2 ; 
-            double theta = asin(L/(2*mid)) ;
-            double theta2 = theta +theta ; 
-            double SS = mid * (theta2) ;
-            if(SS >= c) Lo = mid ; 
-            else Hi = mid ; 
+        // For a circular arc, radius = L/2 gives the longest possible arc
+        // for a fixed chord. Increasing the radius makes the arc shorter.
+        long double low = halfSpan;
+        long double high = max(cableLength, L) * 1e6L;
+
+        for (int i = 0; i < 120; ++i) {
+            const long double radius = (low + high) / 2.0L;
+            const long double arcLength =
+                2.0L * radius * asin(halfSpan / radius);
+
+            if (arcLength > cableLength) {
+                low = radius;
+            } else {
+                high = radius;
+            }
         }
-        double h = Lo -sqrt(Lo*Lo - (L/2)*(L/2)) ; 
-        cout << fixed << setprecision(10) << h << endl;
-        cout << fixed << setprecision(6) << Lo << endl;
-    
-    
-    
-    
-    } 
-       
 
-
-
+        const long double radius = (low + high) / 2.0L;
+        const long double sag =
+            radius - sqrt(radius * radius - halfSpan * halfSpan);
+        cout << sag << '\n';
     }
+
+    return 0;
+}
