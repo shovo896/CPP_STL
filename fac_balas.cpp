@@ -19,7 +19,12 @@ int main(){
             if(SS >= c) Lo = mid ; 
             else Hi = mid ; 
         }
-        cout << fixed << setprecision(10) << Lo << endl; 
+        cout << fixed << setprecision(10) << Lo << endl;
+    
+    
+    
+    
+    } 
        
 
 
