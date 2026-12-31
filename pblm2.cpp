@@ -44,6 +44,10 @@ int main(){
     for(int r = 0 ; r<n ;r++){
         // attempt  to add a[r] to the window
         // clear the condition
+
+        while(st.count(a[r])){
+            st.erase(a[r]) ; 
+            l++ ; 
        
         }
         cout << endl ;
