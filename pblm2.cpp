@@ -54,6 +54,10 @@ int main(){
        
         }
         st.insert(a[r]) ; 
+        for (auto& it : st){
+            cerr << it << " " ; 
+        }
+        cerr << endl ; 
         ans = max(ans ,(int)st.size()) ; 
 
         cout << endl ;
@@ -78,7 +82,7 @@ int main(){
     }
     cout << "Maximum distinct elements in any window of size " << k << " is: " << ans << endl ; 
     return 0 ; 
-    
+
 
     }
 
