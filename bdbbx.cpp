@@ -43,7 +43,7 @@ int main(){
             cout << it << " " ; 
         }
         cout << endl ;
-        cout << "Minimum in current window: " << *mst.begin() << endl ;
+        cout << "Minimum in current window: " << *rmst.begin() << endl ;
 
         //slide 
 
