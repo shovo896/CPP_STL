@@ -27,7 +27,19 @@ int main(){
     multiset<int> mst; 
     for(int i =0 ;i < n ;i++){ 
         mst.insert(a[i]) ; 
+
+
+
+        // start printing answer and printing
+        // L to R = K
+        // R-L +1 = K 
         
+
+
+    for(int r = k-1 ; r<n ;r++){
+
+    }
+
     }
 
 
