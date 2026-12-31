@@ -10,12 +10,26 @@ int main(){
     '''
     for brute  force 
      for each i 
-         for j = i to i +k   
+         for j = i to i +k  
+         
 
+         // but it is very expensive 
 
 
 
     '''
+
+    int k ; 
+    cin >> k ; 
+
+    // storing the slide 
+
+    multiset<int> mst; 
+    for(int i =0 ;i < n ;i++){ 
+        mst.insert(a[i]) ; 
+        
+    }
+
 
 
 
