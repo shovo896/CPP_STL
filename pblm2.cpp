@@ -50,6 +50,8 @@ int main(){
             l++ ; 
        
         }
+        st.insert(a[r]) ; 
+        
         cout << endl ;
         cout << "Minimum in current window: " << *mst.begin() << endl ;
 
