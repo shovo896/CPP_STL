@@ -5,8 +5,19 @@ using namespace std ;
 #include<map>
 #include<climits>
 
-void solve { 
-      int n ; 
+void solve() { 
+    string a ; 
+    cin >> a ; 
+    int n = a.size(),ans = INT_MAX; 
+
+    // storing the window
+
+
+    int freq[4]{
+        
+    }; 
+
+
     cin >> n ; 
     vector<int> a(n) ; 
     for (auto& it : a){
@@ -96,4 +107,11 @@ void solve {
     
 }
 int main(){ 
+    int t ; 
+    cin >> t ; 
+    while(t--){
+        solve() ; 
+    } 
+    return 0 ; 
+
 } 
