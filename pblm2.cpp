@@ -8,6 +8,9 @@ int main(){
         cin >> it ; 
         cout << it << " " ; 
     } 
+
+    set<int> st ; 
+    
     '''
     for brute  force 
      for each i 
@@ -38,10 +41,10 @@ int main(){
 
 
 
-    for(int r = k-1 ; r<n ;r++){
-        cout << "Current window (sorted): " ; 
-        for (auto it : mst){
-            cout << it << " " ; 
+    for(int r = 0 ; r<n ;r++){
+        // attempt  to add a[r] to the window
+        // clear the condition
+       
         }
         cout << endl ;
         cout << "Minimum in current window: " << *mst.begin() << endl ;
