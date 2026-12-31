@@ -9,6 +9,8 @@ int main(){
         cout << it << " " ; 
     } 
 
+    int ans = 1 ; 
+
     set<int> st ; 
     
     '''
@@ -48,10 +50,12 @@ int main(){
         while(st.count(a[r])){
             st.erase(a[r]) ; 
             l++ ; 
+        
        
         }
         st.insert(a[r]) ; 
-        
+        ans = max(ans ,(int)st.size()) ; 
+
         cout << endl ;
         cout << "Minimum in current window: " << *mst.begin() << endl ;
 
