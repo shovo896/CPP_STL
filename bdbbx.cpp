@@ -50,7 +50,14 @@ int main(){
         int l = r - k + 1 ; 
         mst.erase(mst.find(a[l]));
 
-        mst.insert(a[r+1]) ; 
+        if(r< n-1){
+            mst.insert(a[r+1]) ; 
+        }
+
+       // slide the window
+       // mst.insert(a[r+1]) ; 
+
+
         
 
 
