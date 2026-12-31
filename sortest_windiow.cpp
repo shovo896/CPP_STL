@@ -14,13 +14,56 @@ void solve() {
 
 
     int freq[4]{
-        
+
     }; 
 
 
-    cin >> n ; 
-    vector<int> a(n) ; 
+
     for (auto& it : a){
+
+        // add a[r ]
+
+
+
+
+
+
+
+        // attmpt to delete a[l]
+
+
+
+
+
+
+
+
+
+
+        while(st.find(a[r]) != st.end()){
+            st.erase(a[l]) ; 
+            l++ ; 
+        }
+        st.insert(a[r]) ;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
         cin >> it ; 
         cout << it << " " ; 
     } 
