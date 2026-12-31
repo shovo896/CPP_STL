@@ -33,10 +33,16 @@ int main(){
         // start printing answer and printing
         // L to R = K
         // R-L +1 = K 
-        
+        // L = R - K + 1 
+
 
 
     for(int r = k-1 ; r<n ;r++){
+        cout << "Current window (sorted): " ; 
+        for (auto it : mst){
+            cout << it << " " ; 
+        }
+        cout << endl ;
 
     }
 
