@@ -43,6 +43,13 @@ int main(){
             cout << it << " " ; 
         }
         cout << endl ;
+        cout << "Minimum in current window: " << *mst.begin() << endl ;
+
+        //slide 
+
+        int l = r - k + 1 ; 
+        mst.erase(mst.find(a[l]));
+
 
     }
 
