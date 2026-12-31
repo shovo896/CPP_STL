@@ -76,6 +76,9 @@ int main(){
 
 
     }
+    cout << "Maximum distinct elements in any window of size " << k << " is: " << ans << endl ; 
+    return 0 ; 
+    
 
     }
 
